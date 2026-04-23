@@ -4,13 +4,7 @@ public class Equipamento {
 
     private int idEquipamento;
     private String tagPatrimonio;
-
-    public Equipamento() {}
-
-    public Equipamento(int id, String tag) {
-        this.idEquipamento = id;
-        this.tagPatrimonio = tag;
-     }
+    private String sala;
 
     public int getIdEquipamento() {
         return idEquipamento;
@@ -28,8 +22,11 @@ public class Equipamento {
         this.tagPatrimonio = tagPatrimonio;
     }
 
-    @Override
-    public String toString() {
-        return tagPatrimonio;
+    public String getSala() {
+        return sala;
+    }
+
+    public void setSala(String sala) {
+        this.sala = sala;
     }
 }
