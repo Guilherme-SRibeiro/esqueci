@@ -17,7 +17,6 @@ public class Equipamento {
     public String getTagPatrimonio() {
         return tagPatrimonio;
     }
-
     public void setTagPatrimonio(String tagPatrimonio) {
         this.tagPatrimonio = tagPatrimonio;
     }

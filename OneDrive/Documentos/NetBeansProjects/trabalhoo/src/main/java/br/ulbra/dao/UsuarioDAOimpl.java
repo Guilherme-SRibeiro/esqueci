@@ -103,4 +103,32 @@ public boolean existeChamadoPorUsuario(int id) {
 
     return false;
 }
+
+public Usuario logar(String email, String senhaDigitada) {
+    String sql = "SELECT * FROM usuarios WHERE email = ?";
+
+    try (Connection conn = ConnectionFactory.getConnection();
+         PreparedStatement stmt = conn.prepareStatement(sql)) {
+
+        stmt.setString(1, email);
+
+        try (ResultSet rs = stmt.executeQuery()) {
+            if (rs.next()) {
+                String senhaBanco = rs.getString("senha");
+                if (senhaBanco.equals(senhaDigitada)) {
+                    Usuario u = new Usuario();
+                    u.setIdUsuario(rs.getInt("id_usuario"));
+                    u.setNome(rs.getString("nome"));
+                    u.setEmail(rs.getString("email"));
+                    return u;
+                }
+            }
+        }
+    } catch (Exception e) {
+        throw new RuntimeException("Erro no login: " + e.getMessage());
+    }
+    return null;
+}
+
+
 }

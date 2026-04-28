@@ -75,14 +75,14 @@ while (rs.next()) {
 
     return lista;
 }
-
     @Override
     public void atualizar(Chamado c) {
         String sql = "UPDATE chamado_tecnico SET "
-                + "id_usuario=?, id_equipamento=?, problema_relatado=?, diagnostico_tecnico=?, prioridade=?, status=? "
-                + "WHERE id=?";
+             + "id_usuario=?, id_equipamento=?, problema_relatado=?, diagnostico_tecnico=?, prioridade=?, status=? "
+             + "WHERE id=?";
 
-        try (PreparedStatement stmt = conn.prepareStatement(sql)) {
+        try (Connection conn = ConnectionFactory.getConnection();
+            PreparedStatement stmt = conn.prepareStatement(sql)) {
 
             stmt.setInt(1, c.getUsuario().getIdUsuario());
             stmt.setInt(2, c.getEquipamento().getIdEquipamento());
@@ -94,6 +94,8 @@ while (rs.next()) {
 
             stmt.executeUpdate();
 
+            System.out.println("ATUALIZOU NO BANCO");
+
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -102,10 +104,13 @@ while (rs.next()) {
     @Override
     public void excluir(int id) {
         String sql = "DELETE FROM chamado_tecnico WHERE id=?";
+        
+        try (Connection conn = ConnectionFactory.getConnection();
+            PreparedStatement stmt = conn.prepareStatement(sql)) {
 
-        try (PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setInt(1, id);
             stmt.execute();
+
         } catch (Exception e) {
             e.printStackTrace();
         }
