@@ -23,7 +23,7 @@ public class EquipamentoView extends javax.swing.JFrame {
         
         
     tabelaEquipamento.setModel(model);
-    }
+     }
 
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents

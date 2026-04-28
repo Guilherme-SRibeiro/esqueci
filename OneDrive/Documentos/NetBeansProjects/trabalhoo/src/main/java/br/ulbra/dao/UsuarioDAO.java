@@ -10,4 +10,4 @@ public interface UsuarioDAO {
     void atualizar(Usuario u);
     void deletar(int id);
     boolean existeChamadoPorUsuario(int id);
-}
+ }

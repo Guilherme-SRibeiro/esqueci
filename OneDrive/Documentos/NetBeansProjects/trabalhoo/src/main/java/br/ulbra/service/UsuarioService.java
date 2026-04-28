@@ -29,7 +29,7 @@ public class UsuarioService {
     }
 
     dao.deletar(id);
-}
+   }
 
     public List<Usuario> listar() {
         return dao.listar();

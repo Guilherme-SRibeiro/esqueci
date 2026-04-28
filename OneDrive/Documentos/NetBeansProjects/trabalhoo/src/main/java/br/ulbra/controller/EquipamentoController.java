@@ -32,4 +32,4 @@ public class EquipamentoController {
 
         service.atualizar(e);
     }
-}
+ }

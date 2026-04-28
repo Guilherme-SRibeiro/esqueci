@@ -92,7 +92,7 @@ public class LoginView extends javax.swing.JFrame {
                 this.dispose();
             } else {
                 JOptionPane.showMessageDialog(null, "E-mail ou senha inválidos!");
-            }
+             }
     }//GEN-LAST:event_btnEntrarActionPerformed
 
     public static void main(String args[]) {

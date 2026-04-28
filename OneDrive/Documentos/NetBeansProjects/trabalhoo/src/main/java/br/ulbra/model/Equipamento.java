@@ -28,4 +28,4 @@ public class Equipamento {
     public void setSala(String sala) {
         this.sala = sala;
     }
-}
+ }

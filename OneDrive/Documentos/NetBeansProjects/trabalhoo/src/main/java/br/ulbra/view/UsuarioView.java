@@ -23,7 +23,7 @@ public class UsuarioView extends javax.swing.JFrame {
         tabelaUsuario.setModel(model);
 
         listar();
-    }
+     }
     
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents

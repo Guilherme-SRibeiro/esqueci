@@ -9,4 +9,4 @@ public interface EquipamentoDAO {
     List<Equipamento> listar();
     void atualizar(Equipamento e);
     void deletar(int id);
-}
+} 

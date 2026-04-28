@@ -28,4 +28,4 @@ public class EquipamentoService {
     public void deletar(int id) {
         dao.deletar(id);
     }
-}
+ }

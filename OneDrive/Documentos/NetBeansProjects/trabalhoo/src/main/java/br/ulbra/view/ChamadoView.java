@@ -24,7 +24,7 @@ public class ChamadoView extends javax.swing.JFrame {
                 "ID","Usuario","Equipamento","Problema","Prioridade"
             }, 0);
         tabelaUsuario.setModel(model);
-    }
+     }
 
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
